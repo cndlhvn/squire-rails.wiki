@@ -104,3 +104,4 @@ $(document).on 'ready page:load', ->
       return
 
 ```
+![](https://raw.githubusercontent.com/wiki/cndlhvn/squire-rails/images/collection.jpg)

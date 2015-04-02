@@ -1,4 +1,3 @@
-##Squire example source code in rails
 
 squire-rails has generator which can make sample easily.
 

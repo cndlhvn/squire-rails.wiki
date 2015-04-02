@@ -104,3 +104,6 @@ Open the `app/assets/stylesheets/posts.css.scss` to add the following.
   margin: 5px 0;
 }
 ```
+
+##result
+![](https://raw.githubusercontent.com/wiki/cndlhvn/squire-rails/images/basic.jpg)
